@@ -1,0 +1,63 @@
+{
+  "repo": "Dell-G-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Dell G",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell G (6 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "dell"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Dell/G/G15 5510",
+      "slug": "dell-g15-5510-efi",
+      "title_en": "Dell G15 5510",
+      "folder": "Dell-G15-5510",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/G/G3 3500 G5 5500",
+      "slug": "dell-g3-3500-g5-5500-efi",
+      "title_en": "Dell G3 3500 G5 5500",
+      "folder": "Dell-G3-3500-G5-5500",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/G/G3 3579 3779",
+      "slug": "dell-g3-3579-3779-efi",
+      "title_en": "Dell G3 3579 3779",
+      "folder": "Dell-G3-3579-3779",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/G/G3 3590",
+      "slug": "dell-g3-3590-efi",
+      "title_en": "Dell G3 3590",
+      "folder": "Dell-G3-3590",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/G/G5 5587 - G7 7588 - Vostro 7580",
+      "slug": "dell-g5-5587-g7-7588-vostro-7580-efi",
+      "title_en": "Dell G5 5587 - G7 7588 - Vostro 7580",
+      "folder": "Dell-G5-5587-G7-7588-Vostro-7580",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Dell/G/G5 5590 - G7 7590 - G7 7790",
+      "slug": "dell-g5-5590-g7-7590-g7-7790-efi",
+      "title_en": "Dell G5 5590 - G7 7590 - G7 7790",
+      "folder": "Dell-G5-5590-G7-7590-G7-7790",
+      "version": "1.0.8"
+    }
+  ]
+}
