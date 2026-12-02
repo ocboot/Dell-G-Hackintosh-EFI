@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "Dell G",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Dell G (6 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for Dell G Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
