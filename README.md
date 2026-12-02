@@ -17,12 +17,12 @@
 
 ## Supported Models
 
-- **Dell G15 5510** — [EFI Download](https://github.com/ocboot/Dell-G-Hackintosh-EFI/releases/download/latest/Dell-G15-5510-EFI.7z) · [Details](https://ocboot.com/dell-g15-5510-efi/)
-- **Dell G3 3500 G5 5500** — [EFI Download](https://github.com/ocboot/Dell-G-Hackintosh-EFI/releases/download/latest/Dell-G3-3500-G5-5500-EFI.7z) · [Details](https://ocboot.com/dell-g3-3500-g5-5500-efi/)
-- **Dell G3 3579 3779** — [EFI Download](https://github.com/ocboot/Dell-G-Hackintosh-EFI/releases/download/latest/Dell-G3-3579-3779-EFI.7z) · [Details](https://ocboot.com/dell-g3-3579-3779-efi/)
-- **Dell G3 3590** — [EFI Download](https://github.com/ocboot/Dell-G-Hackintosh-EFI/releases/download/latest/Dell-G3-3590-EFI.7z) · [Details](https://ocboot.com/dell-g3-3590-efi/)
-- **Dell G5 5587 - G7 7588 - Vostro 7580** — [EFI Download](https://github.com/ocboot/Dell-G-Hackintosh-EFI/releases/download/latest/Dell-G5-5587-G7-7588-Vostro-7580-EFI.7z) · [Details](https://ocboot.com/dell-g5-5587-g7-7588-vostro-7580-efi/)
-- **Dell G5 5590 - G7 7590 - G7 7790** — [EFI Download](https://github.com/ocboot/Dell-G-Hackintosh-EFI/releases/download/latest/Dell-G5-5590-G7-7590-G7-7790-EFI.7z) · [Details](https://ocboot.com/dell-g5-5590-g7-7590-g7-7790-efi/)
+- **Dell G15 5510** — [EFI Download](https://github.com/ocboot/Dell-G-Hackintosh-EFI/releases/download/latest/Dell-G15-5510-EFI.7z) · [Details](https://ocboot.com/dell-g15-5510-hackintosh-efi/)
+- **Dell G3 3500 G5 5500** — [EFI Download](https://github.com/ocboot/Dell-G-Hackintosh-EFI/releases/download/latest/Dell-G3-3500-G5-5500-EFI.7z) · [Details](https://ocboot.com/dell-g3-3500-g5-5500-hackintosh-efi/)
+- **Dell G3 3579 3779** — [EFI Download](https://github.com/ocboot/Dell-G-Hackintosh-EFI/releases/download/latest/Dell-G3-3579-3779-EFI.7z) · [Details](https://ocboot.com/dell-g3-3579-3779-hackintosh-efi/)
+- **Dell G3 3590** — [EFI Download](https://github.com/ocboot/Dell-G-Hackintosh-EFI/releases/download/latest/Dell-G3-3590-EFI.7z) · [Details](https://ocboot.com/dell-g3-3590-hackintosh-efi/)
+- **Dell G5 5587 - G7 7588 - Vostro 7580** — [EFI Download](https://github.com/ocboot/Dell-G-Hackintosh-EFI/releases/download/latest/Dell-G5-5587-G7-7588-Vostro-7580-EFI.7z) · [Details](https://ocboot.com/dell-g5-5587-g7-7588-vostro-7580-hackintosh-efi/)
+- **Dell G5 5590 - G7 7590 - G7 7790** — [EFI Download](https://github.com/ocboot/Dell-G-Hackintosh-EFI/releases/download/latest/Dell-G5-5590-G7-7590-G7-7790-EFI.7z) · [Details](https://ocboot.com/dell-g5-5590-g7-7590-g7-7790-hackintosh-efi/)
 
 ## Installation Guide
 
